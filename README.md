@@ -9,7 +9,7 @@ A Databricks notebook that reads the **Empirical Security EPSS Model** listing f
 
 **EPSS** (Exploit Prediction Scoring System) estimates the probability that a CVE will be exploited in the wild in the next 30 days. A score of `0.97` means a 97% estimated probability. The percentile tells you what share of all CVEs score at or below that one.
 
-📄 See the notebook and an example of its output: [empiricalsecurity.com/notebooks/epss-notebook](https://www.empiricalsecurity.com/notebooks/epss-notebook)
+See the notebook and an example of its output: [empiricalsecurity.com/notebooks/epss-notebook](https://www.empiricalsecurity.com/notebooks/epss-notebook)
 
 ## Import the notebook
 
@@ -51,7 +51,3 @@ The notebook reads the `empiricalsecurity.epss` table in that catalog.
 |---|---|---|
 | `catalog` | `empirical_security_epss` | The catalog name you chose when you got the Marketplace listing |
 | `look up a CVE` | `CVE-2021-44228` | One or more CVE IDs to look up, separated by commas |
-
----
-
-Made by [Empirical Security](https://www.empiricalsecurity.com).
